@@ -26,6 +26,7 @@
     "@better-auth/test-utils": "1.6.0"
   },
   "changesets": [
+    "add-hydrate-session",
     "cimd-plugin",
     "dcr-graceful-override-confidential",
     "dynamic-baseurl-hardening",
